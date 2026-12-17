@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="./banner.png" alt="Banner" width="100%" />
 
   <h1>Diego</h1>
   <p>Developer italiano</p>
