@@ -6,8 +6,8 @@
 
 ---
 
-### Cosa faccio
-Sviluppo software e programmo servizi come Home Assistant.
+### Cosa faccio:
+Sviluppo software & aiuto con i blocchi dei siti scolastici fornendo liste di giochi da bloccare.
 
 ---
 
